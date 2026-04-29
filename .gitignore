@@ -1,0 +1,11 @@
+# Python cache and virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Test and tool caches
+.pytest_cache/
+
+# Local teaching notes
+FIRST_CLASS_MCP_SCRIPT.md

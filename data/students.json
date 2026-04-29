@@ -1,0 +1,95 @@
+[
+  {
+    "student_id": "S001",
+    "name": "Aarav",
+    "batch": "batch-a",
+    "attendance_percent": 92,
+    "average_quiz_score": 84,
+    "missing_assignments": 0,
+    "weak_topics": []
+  },
+  {
+    "student_id": "S002",
+    "name": "Meera",
+    "batch": "batch-a",
+    "attendance_percent": 68,
+    "average_quiz_score": 58,
+    "missing_assignments": 2,
+    "weak_topics": [
+      "loops",
+      "functions",
+      "conditionals"
+    ]
+  },
+  {
+    "student_id": "S003",
+    "name": "Kabir",
+    "batch": "batch-a",
+    "attendance_percent": 75,
+    "average_quiz_score": 55,
+    "missing_assignments": 1,
+    "weak_topics": [
+      "functions",
+      "lists"
+    ]
+  },
+  {
+    "student_id": "S004",
+    "name": "Ananya",
+    "batch": "batch-a",
+    "attendance_percent": 88,
+    "average_quiz_score": 73,
+    "missing_assignments": 0,
+    "weak_topics": [
+      "dictionaries"
+    ]
+  },
+  {
+    "student_id": "S005",
+    "name": "Rohan",
+    "batch": "batch-b",
+    "attendance_percent": 64,
+    "average_quiz_score": 49,
+    "missing_assignments": 3,
+    "weak_topics": [
+      "loops",
+      "debugging",
+      "functions"
+    ]
+  },
+  {
+    "student_id": "S006",
+    "name": "Priya",
+    "batch": "batch-b",
+    "attendance_percent": 90,
+    "average_quiz_score": 81,
+    "missing_assignments": 0,
+    "weak_topics": [
+      "mini project planning"
+    ]
+  },
+  {
+    "student_id": "S007",
+    "name": "Ishan",
+    "batch": "batch-b",
+    "attendance_percent": 72,
+    "average_quiz_score": 61,
+    "missing_assignments": 1,
+    "weak_topics": [
+      "dictionaries",
+      "functions"
+    ]
+  },
+  {
+    "student_id": "S008",
+    "name": "Sana",
+    "batch": "batch-b",
+    "attendance_percent": 85,
+    "average_quiz_score": 57,
+    "missing_assignments": 0,
+    "weak_topics": [
+      "loops",
+      "functions"
+    ]
+  }
+]
